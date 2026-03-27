@@ -55,7 +55,6 @@ WITH (
 );
 
 
---=====================================================================
 
 BULK INSERT staffs
 FROM 'C:\Users\user\Downloads\staffs.csv'
@@ -65,19 +64,6 @@ WITH (
 );
 
 
-BULK INSERT staffs
-FROM 'C:\Users\user\Downloads\staffs.csv'
-WITH (
-    FIRSTROW = 2,
-    FIELDTERMINATOR = ',',
-    ROWTERMINATOR = '\n',
-    CODEPAGE = '65001',
-    TABLOCK,
-	KEEPNULLS        
-);
-
-
---=====================================================================
 
 BULK INSERT customers
 FROM 'C:\Users\user\Downloads\customers.csv'
